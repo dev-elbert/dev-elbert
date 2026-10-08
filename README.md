@@ -1,16 +1,24 @@
-## Hi there 👋
 
-<!--
-**dev-elbert/dev-elbert** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# Olá! 👋 Bem-vindo ao meu GitHub!
 
-Here are some ideas to get you started:
+Sou desenvolvedor de software e gosto de criar
+soluções que facilitam o dia a dia das pessoas.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🚀 Sobre mim
+- 💻 Desenvolvedor de software
+- 📚 Sempre aprendendo novas tecnologias
+- 🎯 Focado em evoluir minhas habilidades
+- 🤝 Aberto a colaborar em novos projetos
+
+## 🛠️ Tecnologias
+- Delphi
+- JavaScript
+- SQL
+- Git e GitHub
+
+## 📌 Meus projetos
+Confira os repositórios em destaque abaixo!
+
+## 📫 Contato
+- Whatsapp: 77 98148-4658
+- Email: elbertnunes5@gmail.com
