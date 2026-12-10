@@ -11,7 +11,6 @@ soluções que facilitam o dia a dia das pessoas.
 - 🤝 Aberto a colaborar em novos projetos
 
 ## 🛠️ Tecnologias
-- Delphi
 - JavaScript
 - SQL
 - Git e GitHub
